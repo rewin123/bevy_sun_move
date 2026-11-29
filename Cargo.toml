@@ -7,9 +7,9 @@ description = "A Bevy plugin for simulating realistic sun movement"
 authors = ["rewin <rewin1996@gmail.com>"]
 
 [dependencies]
-bevy = "0.19"
+bevy = "0.20"
 rand = { version = "0.10.2", features = ["thread_rng"]}
 
 [dev-dependencies]
-bevy_egui = "0.42"
+bevy_egui = "0.43"
 egui_plot = "0.37"
